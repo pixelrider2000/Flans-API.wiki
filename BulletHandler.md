@@ -1,0 +1,2 @@
+ - getBulletOwner(String uuid)
+   - uuid : UUID of the bullet / entity that might be a bullet
