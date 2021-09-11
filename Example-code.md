@@ -23,7 +23,7 @@
 						cy = p.getLocation().getBlock().getY(),
 						cz = p.getLocation().getBlock().getZ();
 						
-						vHandler.spawnVehicle(p.getLocation().getWorld().getName(), cx, cy, cz, "vehicle", (cx+15), (cy+10), cz);
+						vHandler.spawnDriveable(p.getLocation().getWorld().getName(), cx, cy, cz, "vehicle", (cx+15), (cy+10), cz, 0);
 						p.sendMessage("§6You successfully spawned a vehicle!");
 					}
 				}
