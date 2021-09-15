@@ -20,7 +20,7 @@
 
 - setAmmoAmount(String playerName, int slotOfGun, int rounds, int maxSeperateMagazines)
   > Explanation: Sets the ammo of a given gun to set value
-    - playerName : name of the player that 
+    - playerName : name of the player that has the gun
     - slotOfGun : slot in the player's inventory where the gun is located
     - rounds : number of rounds to which the ammo will be reduced (if set to -1, ammo will be full)
     - maxSeperateMagazines : (for guns that can hold multiple magazines: e.g. grenade launchers or shotguns) maximum amount of individual magazines inside the gun (if set to -1, the gun will be full)
