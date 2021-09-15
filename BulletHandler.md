@@ -1,4 +1,5 @@
 - getBulletOwner(String uuid)
+  > Explanation: Returns the owner of a bullet entity
     - uuid : UUID of the bullet / entity that might be a bullet
 
 - organizeAllAmmo(String playerName)
