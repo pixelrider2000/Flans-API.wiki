@@ -1,4 +1,5 @@
 - putPlayerInDriveable(String playerUUID, String vehicleUUID)
+  > Explanation: Puts a given player in the driver seat of a vehicle
     - playerUUID : UUID of player
     - vehicleUUID : UUID of vehicle to put the player in
       
