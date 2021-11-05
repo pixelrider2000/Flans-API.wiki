@@ -23,7 +23,7 @@
     - gunID : ID of the gun
 
 - changePaintjob(String playerName, int slotOfGun, int paintJobID)
-  > Explanation: Returns the maximum amount of paintjobs a gun has
+  > Explanation: Changes the current paintjob of a gun
     - playerName : name of the player who holds the gun
     - slotOfGun : slot in which the player holds the gun
     - paintJobID : ID of the paintjob / position in paintjob list
