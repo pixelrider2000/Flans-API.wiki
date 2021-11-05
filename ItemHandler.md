@@ -18,6 +18,16 @@
   > Explanation: Returns how many rounds a given ammo can hold
     - itemID : ID of the bullet
 
+- getMaxPaintJobs(int gunID)
+  > Explanation: Returns the maximum amount of paintjobs a gun has
+    - gunID : ID of the gun
+
+- changePaintjob(String playerName, int slotOfGun, int paintJobID)
+  > Explanation: Returns the maximum amount of paintjobs a gun has
+    - playerName : name of the player who holds the gun
+    - slotOfGun : slot in which the player holds the gun
+    - paintJobID : ID of the paintjob / position in paintjob list
+
 - setAmmoAmount(String playerName, int slotOfGun, int rounds, int maxSeperateMagazines)
   > Explanation: Sets the ammo of a given gun to set value
     - playerName : name of the player that has the gun
