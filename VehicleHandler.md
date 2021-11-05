@@ -38,7 +38,7 @@
     - ids : list of all items to put in the driveable (ID, NBT, amount)
     - inventorySection : either cargo, ammo, shells or mines
     - replaceExistingItems : whether or not to replace items that are already in the driveable
-  !A coding example for this method can be found!
+  !A coding example for this method can be found in the "Example code"-wiki!
 
 - isSeat(String entityUUID)
   > Explanation: Returns whether or not a given entity is a seat
